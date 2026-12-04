@@ -78,7 +78,7 @@ jobs:
 
       - name: Run PR Agent review
         if: steps.reviewable.outputs.has_reviewable == 'true'
-        uses: the-pr-agent/pr-agent@v0.49.0
+        uses: the-pr-agent/pr-agent@v0.51.0
         env:
           OPENROUTER__KEY: ${{ secrets.OPENROUTER_PR_AGENT }}
           config.model: 'openrouter/deepseek/deepseek-v4.1-flash-1017'
